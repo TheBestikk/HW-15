@@ -1,0 +1,41 @@
+.holder {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  width: 500px;
+  height: 200px;
+  border-radius: 20px;
+  border: 1px solid black;
+}
+
+.item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-basis: calc((100% - 0px) / 3);
+  font-size: 24px;
+  padding-top: 15px;
+}
+
+.item:nth-child(1) {
+  background: tomato;
+  order: 1;
+}
+
+.item:nth-child(5) {
+  background: orange;
+  order: 2;
+}
+
+.item:nth-child(3) {
+  background: purple;
+}
+
+.item:nth-child(2) {
+  background: steelblue;
+}
+
+.item:nth-child(4) {
+  background: green;
+  order: -1;
+}
