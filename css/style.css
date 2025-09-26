@@ -6,6 +6,7 @@
   height: 200px;
   border-radius: 20px;
   border: 1px solid black;
+  overflow: hidden;
 }
 
 .item {
@@ -14,17 +15,18 @@
   align-items: center;
   flex-basis: calc((100% - 0px) / 3);
   font-size: 24px;
-  padding-top: 15px;
 }
 
 .item:nth-child(1) {
   background: tomato;
   order: 1;
+  flex-basis: 50%;
 }
 
 .item:nth-child(5) {
   background: orange;
   order: 2;
+  flex-basis: 50%;
 }
 
 .item:nth-child(3) {
